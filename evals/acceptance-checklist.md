@@ -13,7 +13,7 @@ Record pass, fail, or not verified with brief evidence. Do not mark a check pass
 ## Creative production
 
 - [ ] The full character bible and consistent voice/accent phrase are reused.
-- [ ] Scene expression, dialogue, and vocal emotion follow the intended emotional wave.
+- [ ] Clothing, background landmarks and lighting stay consistent; expressions start naturally and develop with the dialogue and vocal delivery.
 - [ ] Before submission, each image prompt describes one coherent pose with compatible hand roles, natural alignment, and framing that accommodates the interaction.
 - [ ] Relevant props have explicit size, orientation, contact points, and plausible support; the prompt contains no contradictory grip or gesture requests.
 - [ ] Prompt enhancement was controlled or its exposed text reviewed; any inability to control or review it is recorded.

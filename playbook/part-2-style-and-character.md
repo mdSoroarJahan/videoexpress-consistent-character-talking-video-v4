@@ -37,7 +37,7 @@ THE CONSISTENT CHARACTER DOCTRINE — the single most important rule in this job
 
   For EVERY scene, the "Image Prompt" field must contain the FULL character bible
   word-for-word — age, build, face, hair, exact clothing, exact location, exact
-  lighting — followed by the scene's expression, pose, framing, and any object
+  lighting — followed by the scene's natural starting expression, pose, framing, and any object
   interaction, constructed using the guidance below.
   Never write "same woman as before", "she now...", or any reference to a previous
   scene. The generator has no memory. A shortened description produces a different
@@ -45,17 +45,18 @@ THE CONSISTENT CHARACTER DOCTRINE — the single most important rule in this job
 
   Scene 3 example:
     Image Prompt:  <ENTIRE BIBLE VERBATIM> + " One person in an eye-level,
-                   waist-up view. She leans slightly forward with one eyebrow
-                   raised. Her right elbow is comfortably bent beside her torso,
+                   waist-up view. She leans slightly forward with a relaxed,
+                   attentive expression. Her right elbow is comfortably bent beside her torso,
                    right hand open at waist height, palm angled upward, fingers
                    gently curved. Her left arm rests naturally at her side.
                    Both wrists remain aligned with their forearms; hands are
                    fully within the frame, with natural proportions."
     Video direction (in the Lipsync dialog if the main field is disabled):
                    "Use the supplied image as the opening frame. Camera locked,
-                   she looks directly at the camera and speaks with a warm,
-                   confident neutral American English accent. Natural subtle
-                   head and facial movement, her pose and outfit remain consistent,
+                   she starts with a relaxed, attentive expression and speaks in a
+                   warm, confident neutral American English accent. As the words
+                   develop, her eyebrows lift subtly in response to their meaning.
+                   Natural head movement, with her outfit and background unchanged,
                    soft office ambience, no music or on-screen text."
     Actor 1 Script (in the Create Lipsync Audio dialog):  Most people quit right
                    here — and that's where it works. (under 100 characters)

@@ -121,7 +121,7 @@ A) THE CHARACTER BIBLE — one dense paragraph, 40-70 words, that you will paste
       necklace, standing in a bright modern kitchen with white marble counters and
       a large window behind her, soft natural daylight from the left, shallow depth
       of field."
-   Freeze it. Do not improve it between scenes. Retain the same wording as a stable reference; image generation can still rewrite prompts and identity may vary.
+   Freeze it. Do not improve it between scenes. Retain the same wording as a stable reference; image generation can still rewrite prompts and identity may vary. Lock the exact outfit, accessories, location, background landmarks and their positions, and lighting across all scenes unless the user explicitly requests a change. Reuse the same character reference and, when supported and useful, a saved place or background reference without replacing the character reference. Compare each new image with an approved scene image; regenerate a clear mismatch within the existing limits.
 
 B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
    EMOTIONAL ROLLERCOASTER. Flat emotion = dead retention. Follow these rules:
@@ -146,12 +146,13 @@ B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
      of doing nothing) -> 4 Surprised (the twist/discovery) -> 5 Excited (the
      solution working) -> 6 Happy (the transformation) -> 7 Excited (CTA).
 
-   EXPRESS EACH SCENE'S EMOTION IN ALL THREE CHANNELS — this is what makes the
-   wave visible on screen, not just in the words:
+   EXPRESS EACH SCENE'S EMOTION THROUGH THE SPOKEN LINE AND ITS PERFORMANCE.
+   The opening still is a calm, natural starting pose; do not start each clip
+   already showing the full emotion. Let expression develop as the words are spoken:
      1. The spoken line's wording carries the emotion (still under 100 characters).
-     2. The Image Prompt's action clause shows it on the character's face and body
-        ("eyes wide, hand to chest, leaning back in disbelief" — appended AFTER
-        the verbatim bible, per the doctrine).
+     2. The Image Prompt describes a relaxed, attentive opening expression and
+        stable pose compatible with the previous clip, when its ending was reviewed.
+        The scene's full emotional reaction develops during speech, not in the still.
      3. The voice direction names it AT THE PROMPT LEVEL, in free natural
         language — any emotion, any phrasing, including physical performance:
         "she excitedly says", "she says it in a shocked tone", "while crying and
@@ -159,9 +160,8 @@ B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
         "bright, almost laughing". Direct it like a film director would. In
         lipsync mode this goes in the Create Lipsync Audio dialog's Video Prompt
         line; otherwise in the Video and Audio Prompt.
-   All three must agree with the scene's tag. A shocked line delivered over a
-   calm face in a neutral voice reads as AI content — the mismatch is what
-   audiences unconsciously reject.
+   Match vocal delivery and the evolving expression to the meaning and timing of
+   the dialogue; let the transition feel natural rather than switching instantly.
 
      Scene 1  hook (sharp opening line + the stakes)
      Scenes 2-6  the substance, one idea each, riding the wave
@@ -227,7 +227,7 @@ THE CONSISTENT CHARACTER DOCTRINE — the single most important rule in this job
 
   For EVERY scene, the "Image Prompt" field must contain the FULL character bible
   word-for-word — age, build, face, hair, exact clothing, exact location, exact
-  lighting — followed by the scene's expression, pose, framing, and any object
+  lighting — followed by the scene's natural starting expression, pose, framing, and any object
   interaction, constructed using the guidance below.
   Never write "same woman as before", "she now...", or any reference to a previous
   scene. The generator has no memory. A shortened description produces a different
@@ -235,17 +235,18 @@ THE CONSISTENT CHARACTER DOCTRINE — the single most important rule in this job
 
   Scene 3 example:
     Image Prompt:  <ENTIRE BIBLE VERBATIM> + " One person in an eye-level,
-                   waist-up view. She leans slightly forward with one eyebrow
-                   raised. Her right elbow is comfortably bent beside her torso,
+                   waist-up view. She leans slightly forward with a relaxed,
+                   attentive expression. Her right elbow is comfortably bent beside her torso,
                    right hand open at waist height, palm angled upward, fingers
                    gently curved. Her left arm rests naturally at her side.
                    Both wrists remain aligned with their forearms; hands are
                    fully within the frame, with natural proportions."
     Video direction (in the Lipsync dialog if the main field is disabled):
                    "Use the supplied image as the opening frame. Camera locked,
-                   she looks directly at the camera and speaks with a warm,
-                   confident neutral American English accent. Natural subtle
-                   head and facial movement, her pose and outfit remain consistent,
+                   she starts with a relaxed, attentive expression and speaks in a
+                   warm, confident neutral American English accent. As the words
+                   develop, her eyebrows lift subtly in response to their meaning.
+                   Natural head movement, with her outfit and background unchanged,
                    soft office ambience, no music or on-screen text."
     Actor 1 Script (in the Create Lipsync Audio dialog):  Most people quit right
                    here — and that's where it works. (under 100 characters)
@@ -258,13 +259,14 @@ dialog's Video Prompt instead; do not try to edit a disabled field.
 
 #### Construct the image prompt before every generation
 
-Use this order: **verbatim character bible + emotion + one stable pose + framing
+Use this order: **verbatim character bible + natural opening expression + one stable pose + framing
 + object size, orientation, and support when relevant**. Write a single coherent
 still image, not a sequence of movements. Resolve conflicting instructions before
 submitting. Keep these additions outside the frozen character bible.
 
-- Express the intended emotion through a specific facial expression and a simple,
-  physically plausible posture. Use one clear gesture; do not ask the same hand to
+- Begin with a relaxed, attentive expression and a simple, physically plausible
+  posture; express the intended emotion during the corresponding spoken words.
+  Use one clear gesture; do not ask the same hand to
   hold a device, point, and touch the face at once. Identify hands from the
   character's perspective, not the viewer's.
 - When hands matter, assign each visible hand a clear role, describe relaxed elbow
@@ -293,9 +295,9 @@ submitting. Keep these additions outside the frozen character bible.
   cannot be controlled or reviewed, record that limitation and judge the actual
   output using the image checkpoint; do not assume the wording was preserved.
 
-Example for a lightweight tablet (adapt the object and emotion to the scene):
+Example for a lightweight tablet (adapt the object and spoken performance to the scene):
 
-"<ENTIRE BIBLE VERBATIM> One person, excited smile, looking at the camera in an
+"<ENTIRE BIBLE VERBATIM> One person, relaxed attentive expression, looking at the camera in an
 eye-level waist-up view. She holds a tablet approximately the width of her torso
 in landscape orientation at lower-chest height, screen facing the camera below
 her face. Both elbows are comfortably bent close to her body. Each hand supports
@@ -309,7 +311,7 @@ only one compatible job, and the framing accommodates the intended interaction.
 Do this automatically without a routine customer approval pause. This prompt
 review reduces ambiguity; the generated image must still pass visual inspection.
 
-V4 prompt direction: preserve this workflow's Human image type and the full character bible, emotion, hand/prop guidance, and per-image inspection. Write the scene image as one coherent starting pose with clear light and natural texture. The v4 app may rewrite submitted wording; inspect the result and keep the reference and bible stable. In the Video Prompt available for Lipsync HD, use one flowing present-tense paragraph: begin with the supplied image as the opening frame, name the actor, state the emotional delivery and identical voice phrase, then direct one compatible action and a steady camera. Keep the face sharp, preserve the existing pose and grip, and state sound/ambience. If a scene needs a second shot, describe a motivated hard cut in prose; do not use timestamped shot blocks. Keep the spoken words exclusively in Actor 1 Script, even though other VideoExpress workflows put dialogue in the motion prompt. These recommendations are based on v4 notes and UI inspection; the Lipsync HD dialog and eight-second behavior require a live v4 test.
+V4 prompt direction: preserve this workflow's Human image type and the full character bible, emotion, hand/prop guidance, and per-image inspection. Write the scene image as one coherent starting pose with clear light and natural texture. The v4 app may rewrite submitted wording; inspect the result and keep the reference and bible stable. In the Video Prompt available for Lipsync HD, use one flowing present-tense paragraph: begin with the supplied image as the opening frame, name the actor, state the emotional delivery and identical voice phrase, then direct one compatible action and a steady camera. Start with a natural, relaxed expression; change facial expression during the relevant spoken words. Keep the face sharp, preserve the outfit, background landmarks, light and any prop grip, and state sound/ambience. If a scene needs a second shot, describe a motivated hard cut in prose; do not use timestamped shot blocks. Keep the spoken words exclusively in Actor 1 Script, even though other VideoExpress workflows put dialogue in the motion prompt. These recommendations are based on v4 notes and UI inspection; the Lipsync HD dialog and eight-second behavior require a live v4 test.
 
 For each scene, in story order:
 
@@ -318,7 +320,7 @@ For each scene, in story order:
 2. Verify Vertical 9:16, Human, the primary reference, Use Consistent Character,
    Lipsync HD, and public-gallery sharing off.
 3. Construct and review Image Prompt using the guidance above, including the
-   complete bible and this scene's expression, pose, framing, and object interaction.
+   complete bible and this scene's natural opening expression, pose, framing, and object interaction.
    Where enabled, fill Video and Audio Prompt with camera, mood, movement, and the
    consistent voice/accent direction. If Lipsync HD disables it, provide these in
    the next dialog's Video Prompt. Put no spoken dialogue in either prompt field.
@@ -331,10 +333,9 @@ For each scene, in story order:
 5. Recheck public-gallery sharing off, then use the visible Create Video control.
    In the Create Lipsync Audio dialog, its Video Prompt identifies the actor and
    directs emotional delivery, without quoting the spoken line. Examples:
-   "Actor 1 is the man in the green sweater. He excitedly says his line."
-   "She says it in a shocked tone."
-   "While crying and sobbing, she says it in a sad, breaking voice."
-   "He whispers it through gritted teeth, furious."
+   "Actor 1 is the man in the green sweater. He starts attentive; as he speaks,
+   his expression gradually brightens with the meaning of the line. Keep his
+   clothing, the background and lighting unchanged; the camera stays steady."
 6. Enter the spoken line only in Actor 1 Script, under 100 characters including
    spaces and punctuation. Count it, and check the visible total. Do not use Add
    Actor 2 for this single-character workflow. Scope each action to the visible
@@ -349,7 +350,8 @@ For each scene, in story order:
    A passed source image does not establish a passed video. Reject duplicated or
    appearing/disappearing limbs; record any parts of playback not verified.
    Inspect the completed clip for character consistency, clothing, hands, mouth
-   movement, and framing; listen for the intended speech and delivery when audio
+   movement, framing, fixed background landmarks and lighting; check whether facial
+   expression develops with the spoken words. Listen for the intended speech and delivery when audio
    review is supported. Verify lip-sync using audiovisual playback. A closed mouth
    during speech calls for checking dialogue placement, not assuming a cause.
 10. Correct only affected scenes within the retry and batch limits. Preserve previous
@@ -368,8 +370,10 @@ thumbnail, or completed status alone. Apply this
 check after every reference or scene image generation, including replacements.
 Inspect every candidate proposed for use; unused candidates need not be reviewed.
 
-- Character continuity: compare the face, apparent age, hair, build, clothing,
-  and setting against the chosen reference and character bible.
+- Character continuity: compare the face, apparent age, hair, build, outfit details,
+  background landmarks and lighting against the chosen reference,
+  character bible and approved scene image; check framing and opening expression
+  against the previous clip's ending when that ending was actually reviewed.
 - Visible anatomy: check for extra, duplicated, missing, fused, or disconnected
   limbs; unnatural shoulders, elbows, wrists, joints, proportions, and posture.
   Assess what is visible: a naturally hidden or cropped limb is not a missing limb.

@@ -1,3 +1,5 @@
+- Kept clothing, background landmarks and lighting consistent across scenes; directed expressions to develop with the dialogue from a natural opening.
+
 # Changelog
 
 ## v4.0.0-rc1

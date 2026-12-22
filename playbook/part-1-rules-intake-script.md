@@ -123,7 +123,7 @@ A) THE CHARACTER BIBLE — one dense paragraph, 40-70 words, that you will paste
       necklace, standing in a bright modern kitchen with white marble counters and
       a large window behind her, soft natural daylight from the left, shallow depth
       of field."
-   Freeze it. Do not improve it between scenes. Retain the same wording as a stable reference; image generation can still rewrite prompts and identity may vary.
+   Freeze it. Do not improve it between scenes. Retain the same wording as a stable reference; image generation can still rewrite prompts and identity may vary. Lock the exact outfit, accessories, location, background landmarks and their positions, and lighting across all scenes unless the user explicitly requests a change. Reuse the same character reference and, when supported and useful, a saved place or background reference without replacing the character reference. Compare each new image with an approved scene image; regenerate a clear mismatch within the existing limits.
 
 B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
    EMOTIONAL ROLLERCOASTER. Flat emotion = dead retention. Follow these rules:
@@ -148,12 +148,13 @@ B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
      of doing nothing) -> 4 Surprised (the twist/discovery) -> 5 Excited (the
      solution working) -> 6 Happy (the transformation) -> 7 Excited (CTA).
 
-   EXPRESS EACH SCENE'S EMOTION IN ALL THREE CHANNELS — this is what makes the
-   wave visible on screen, not just in the words:
+   EXPRESS EACH SCENE'S EMOTION THROUGH THE SPOKEN LINE AND ITS PERFORMANCE.
+   The opening still is a calm, natural starting pose; do not start each clip
+   already showing the full emotion. Let expression develop as the words are spoken:
      1. The spoken line's wording carries the emotion (still under 100 characters).
-     2. The Image Prompt's action clause shows it on the character's face and body
-        ("eyes wide, hand to chest, leaning back in disbelief" — appended AFTER
-        the verbatim bible, per the doctrine).
+     2. The Image Prompt describes a relaxed, attentive opening expression and
+        stable pose compatible with the previous clip, when its ending was reviewed.
+        The scene's full emotional reaction develops during speech, not in the still.
      3. The voice direction names it AT THE PROMPT LEVEL, in free natural
         language — any emotion, any phrasing, including physical performance:
         "she excitedly says", "she says it in a shocked tone", "while crying and
@@ -161,9 +162,8 @@ B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
         "bright, almost laughing". Direct it like a film director would. In
         lipsync mode this goes in the Create Lipsync Audio dialog's Video Prompt
         line; otherwise in the Video and Audio Prompt.
-   All three must agree with the scene's tag. A shocked line delivered over a
-   calm face in a neutral voice reads as AI content — the mismatch is what
-   audiences unconsciously reject.
+   Match vocal delivery and the evolving expression to the meaning and timing of
+   the dialogue; let the transition feel natural rather than switching instantly.
 
      Scene 1  hook (sharp opening line + the stakes)
      Scenes 2-6  the substance, one idea each, riding the wave
