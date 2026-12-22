@@ -10,7 +10,12 @@ Ask together only for missing inputs: the topic and whether to use an authorized
 
 Read the v4.0.0-rc1 PLAYBOOK.md supplied in this package or Project, or https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/PLAYBOOK.md and follow it from Section 1 through completion. Its final line must be:
 END OF PLAYBOOK — Consistent Character Talking Video — v4.0.0-rc1 — Sections 1–7 complete.
-If truncated, read the four playbook/ parts in order. If unavailable use PROMPT_COMPACT.md. If you cannot access either, ask me for the current package.
+If the full playbook is truncated, read all four parts in order using these normal GitHub pages:
+1. https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-1-rules-intake-script.md
+2. https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-2-style-and-character.md
+3. https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-3-shots-and-prompts.md
+4. https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-4-edit-deliver-troubleshoot.md
+Prefer the linked GitHub pages rather than opening raw text pages. Respect any browser permission request. If unavailable use PROMPT_COMPACT.md. If you cannot access either, ask me for the current package.
 
 Preserve this workflow's character bible, seven-scene emotional wave and script, dialogue-timed expressions, fixed clothing and background, full image and clip inspection, and consistent voice. Generate or use the authorized character reference, build each scene from it and use Lipsync HD. Put each spoken line under 100 characters in Actor 1 Script in the Create Lipsync Audio dialog; put motion, voice and emotional delivery in that dialog's Video Prompt if the main video field is disabled. Track and review every image and clip, then assemble matching audio and video, preserve synchronization, save a new project, export and verify the MP4.
 

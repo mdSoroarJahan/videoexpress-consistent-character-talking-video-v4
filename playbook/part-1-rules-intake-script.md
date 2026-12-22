@@ -4,6 +4,13 @@
 
 > **Release candidate, v4.0.0-rc1.** This package retains the original talking-character and Lipsync HD production method. V4 prompt and UI guidance is based on prior dev inspection; the complete Lipsync HD route and production server have not been verified. If this page is truncated, read the four files in playbook/ in order. The last line must be the END OF PLAYBOOK marker.
 
+If the full page is incomplete, read these four normal GitHub pages in order:
+1. [Part 1: rules, intake and script](https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-1-rules-intake-script.md)
+2. [Part 2: character and reference](https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-2-style-and-character.md)
+3. [Part 3: scenes and prompts](https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-3-shots-and-prompts.md)
+4. [Part 4: editing, delivery and troubleshooting](https://github.com/mdSoroarJahan/videoexpress-consistent-character-talking-video-v4/blob/main/playbook/part-4-edit-deliver-troubleshoot.md)
+Prefer the linked GitHub pages over raw text pages and respect browser permission requests.
+
 
 Use this reviewed workflow when the customer asks to create a video with it.
 Providing this document for review does not authorize executing production.
