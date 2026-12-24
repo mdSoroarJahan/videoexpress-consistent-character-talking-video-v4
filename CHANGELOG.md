@@ -2,6 +2,11 @@
 
 # Changelog
 
+## v4.0.0-rc2 (voice-prop-anchor)
+
+- Added a frozen VOICE ANCHOR sentence per character (gender+age, pitch, timbre, pace, accent, personality, habit), pasted verbatim at the start of every Lipsync Video Prompt; only the scene emotion follows it.
+- Added PROP ANCHOR lines for recurring objects, pasted verbatim in image and video prompts, with an optional prop reference image in Reference Photo 2 and a prop consistency check.
+
 ## v4.0.0-rc1
 
 - Repackaged original workflow at commit 29b8a58 into loader, full and split playbook, compact prompt, skill and references.

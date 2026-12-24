@@ -1,4 +1,4 @@
-# Consistent Character Talking Video — Full Playbook v4.0.0-rc1
+# Consistent Character Talking Video — Full Playbook v4.0.0-rc2
 
 > **Release candidate, v4.0.0-rc1.** This package retains the original talking-character and Lipsync HD production method. V4 prompt and UI guidance is based on prior dev inspection; the complete Lipsync HD route and production server have not been verified. If this page is truncated, read the four files in playbook/ in order. The last line must be the END OF PLAYBOOK marker.
 
@@ -182,8 +182,35 @@ B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
    feels short of ~60 seconds, ADD MORE SCENES (8-10 short scenes beats 6 long
    ones) — never stretch a line past 100 characters.
 
-C) THE VOICE — pick one and reuse the identical wording every scene, e.g.
-   "neutral American English accent, warm confident tone, natural conversational pace".
+C) THE VOICE ANCHOR — one fixed sentence that pins down this character's voice,
+   written once in Step 1 and pasted VERBATIM at the start of the Lipsync Video
+   Prompt in EVERY scene. Build it from the character (age, gender, personality,
+   origin, the story's tone) so the voice matches the person on screen. Fill all
+   seven slots in this order:
+     gender + age of voice; pitch (low / medium / high); timbre (warm, raspy,
+     bright, breathy...); default pace; accent; personality/attitude; one
+     signature habit (a small laugh, a pause before key words...).
+   Format:
+     "Only <Name> (female, mid-30s voice; medium-low pitch; warm and slightly husky;
+      steady, unhurried pace; neutral American accent; calm, reassuring confidence;
+      a soft breath before key words) speaks in English."
+   Freeze it like the bible. Never reword it between scenes. Each scene's emotion
+   is added AFTER the anchor ("...speaks in English. In this scene she sounds
+   shocked, voice rising") — the emotion changes, the anchor never does.
+
+D) THE PROP ANCHOR — for every object the character holds, shows or uses in more
+   than one scene (phone, torch, mug, notebook, product...), write one fixed line:
+     "PROP ANCHOR — <NAME>: <type>, <size relative to the hand or torso>, <exact
+      colour and material>, <shape>, <one or two distinctive marks such as a crack,
+      sticker, logo-free label or scratch>."
+   Paste it VERBATIM in the Image Prompt (after the bible, before the pose clause)
+   and in the Lipsync Video Prompt of every scene where that prop is visible. Add a
+   short per-scene state when it changes (screen on/off, lid open/closed). Never
+   describe the same prop with different words.
+   For the most important prop, generate one clean prop reference image (the prop
+   alone on a plain neutral surface, full object visible, no hands), inspect it,
+   save it, and put it in Reference Photo 2 for the scenes that show the prop.
+   Leave Reference Photo 2 empty in scenes without a prop.
 
 Show the script as a progress update without adding a routine approval checkpoint.
 The creative duration and word-count estimates are planning guidance; actual
@@ -226,7 +253,9 @@ For both paths:
    follow the authorization and action-time confirmation rules above.
 2. For a saved character select Use Character, choose the named reference and confirm it fills the primary slot. For an uploaded photo use Reference Photo 1 and select the intended image from the library. Do not identify it by recency alone.
 3. Verify the thumbnail is in slot 1. Leave Reference Photo 2 empty for this
-   single-character video. Preserve the reference throughout production.
+   single-character video, except for the prop reference image from the PROP
+   ANCHOR rule (Step 1 D) in scenes that show that prop. Never put a second
+   person in Reference Photo 2. Preserve the reference throughout production.
 
 ### Step 4 — Generate and inspect each scene
 
@@ -266,7 +295,7 @@ dialog's Video Prompt instead; do not try to edit a disabled field.
 
 #### Construct the image prompt before every generation
 
-Use this order: **verbatim character bible + natural opening expression + one stable pose + framing
+Use this order: **verbatim character bible + verbatim PROP ANCHOR line(s) for props in the scene + natural opening expression + one stable pose + framing
 + object size, orientation, and support when relevant**. Write a single coherent
 still image, not a sequence of movements. Resolve conflicting instructions before
 submitting. Keep these additions outside the frozen character bible.
@@ -318,7 +347,7 @@ only one compatible job, and the framing accommodates the intended interaction.
 Do this automatically without a routine customer approval pause. This prompt
 review reduces ambiguity; the generated image must still pass visual inspection.
 
-V4 prompt direction: preserve this workflow's Human image type and the full character bible, emotion, hand/prop guidance, and per-image inspection. Write the scene image as one coherent starting pose with clear light and natural texture. The v4 app may rewrite submitted wording; inspect the result and keep the reference and bible stable. In the Video Prompt available for Lipsync HD, use one flowing present-tense paragraph: begin with the supplied image as the opening frame, name the actor, state the emotional delivery and identical voice phrase, then direct one compatible action and a steady camera. Start with a natural, relaxed expression; change facial expression during the relevant spoken words. Keep the face sharp, preserve the outfit, background landmarks, light and any prop grip, and state sound/ambience. If a scene needs a second shot, describe a motivated hard cut in prose; do not use timestamped shot blocks. Keep the spoken words exclusively in Actor 1 Script, even though other VideoExpress workflows put dialogue in the motion prompt. These recommendations are based on v4 notes and UI inspection; the Lipsync HD dialog and eight-second behavior require a live v4 test.
+V4 prompt direction: preserve this workflow's Human image type and the full character bible, emotion, hand/prop guidance, and per-image inspection. Write the scene image as one coherent starting pose with clear light and natural texture. The v4 app may rewrite submitted wording; inspect the result and keep the reference and bible stable. In the Video Prompt available for Lipsync HD, use one flowing present-tense paragraph: begin with the supplied image as the opening frame, paste the frozen VOICE ANCHOR verbatim, then this scene's emotional delivery, then the verbatim PROP ANCHOR line for any visible prop, then direct one compatible action and a steady camera. Start with a natural, relaxed expression; change facial expression during the relevant spoken words. Keep the face sharp, preserve the outfit, background landmarks, light and any prop grip, and state sound/ambience. If a scene needs a second shot, describe a motivated hard cut in prose; do not use timestamped shot blocks. Keep the spoken words exclusively in Actor 1 Script, even though other VideoExpress workflows put dialogue in the motion prompt. These recommendations are based on v4 notes and UI inspection; the Lipsync HD dialog and eight-second behavior require a live v4 test.
 
 For each scene, in story order:
 
@@ -392,6 +421,10 @@ Inspect every candidate proposed for use; unused candidates need not be reviewed
   and trace each to its wrist, elbow, and shoulder. Check the chest, waist, sides,
   and frame edges for a stray hand; a plausible close-up of one hand is not a pass
   for the whole body. Record which hands are visible, occluded, or cropped.
+- Prop consistency: compare every anchored prop with its PROP ANCHOR line and
+  prop reference image: same colour, material, shape, size and distinctive marks.
+  A prop that changes colour or shape between scenes is a mismatch; regenerate
+  within the existing limits.
 - Object interaction: check the object's size and orientation, plausible finger
   placement and grip, contact and occlusion, and support appropriate to its apparent
   weight. Reject a large device floating above a hand, fingers passing through it,

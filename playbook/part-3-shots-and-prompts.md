@@ -2,7 +2,7 @@
 
 #### Construct the image prompt before every generation
 
-Use this order: **verbatim character bible + natural opening expression + one stable pose + framing
+Use this order: **verbatim character bible + verbatim PROP ANCHOR line(s) for props in the scene + natural opening expression + one stable pose + framing
 + object size, orientation, and support when relevant**. Write a single coherent
 still image, not a sequence of movements. Resolve conflicting instructions before
 submitting. Keep these additions outside the frozen character bible.
@@ -54,7 +54,7 @@ only one compatible job, and the framing accommodates the intended interaction.
 Do this automatically without a routine customer approval pause. This prompt
 review reduces ambiguity; the generated image must still pass visual inspection.
 
-V4 prompt direction: preserve this workflow's Human image type and the full character bible, emotion, hand/prop guidance, and per-image inspection. Write the scene image as one coherent starting pose with clear light and natural texture. The v4 app may rewrite submitted wording; inspect the result and keep the reference and bible stable. In the Video Prompt available for Lipsync HD, use one flowing present-tense paragraph: begin with the supplied image as the opening frame, name the actor, state the emotional delivery and identical voice phrase, then direct one compatible action and a steady camera. Start with a natural, relaxed expression; change facial expression during the relevant spoken words. Keep the face sharp, preserve the outfit, background landmarks, light and any prop grip, and state sound/ambience. If a scene needs a second shot, describe a motivated hard cut in prose; do not use timestamped shot blocks. Keep the spoken words exclusively in Actor 1 Script, even though other VideoExpress workflows put dialogue in the motion prompt. These recommendations are based on v4 notes and UI inspection; the Lipsync HD dialog and eight-second behavior require a live v4 test.
+V4 prompt direction: preserve this workflow's Human image type and the full character bible, emotion, hand/prop guidance, and per-image inspection. Write the scene image as one coherent starting pose with clear light and natural texture. The v4 app may rewrite submitted wording; inspect the result and keep the reference and bible stable. In the Video Prompt available for Lipsync HD, use one flowing present-tense paragraph: begin with the supplied image as the opening frame, paste the frozen VOICE ANCHOR verbatim, then this scene's emotional delivery, then the verbatim PROP ANCHOR line for any visible prop, then direct one compatible action and a steady camera. Start with a natural, relaxed expression; change facial expression during the relevant spoken words. Keep the face sharp, preserve the outfit, background landmarks, light and any prop grip, and state sound/ambience. If a scene needs a second shot, describe a motivated hard cut in prose; do not use timestamped shot blocks. Keep the spoken words exclusively in Actor 1 Script, even though other VideoExpress workflows put dialogue in the motion prompt. These recommendations are based on v4 notes and UI inspection; the Lipsync HD dialog and eight-second behavior require a live v4 test.
 
 For each scene, in story order:
 
@@ -128,6 +128,10 @@ Inspect every candidate proposed for use; unused candidates need not be reviewed
   and trace each to its wrist, elbow, and shoulder. Check the chest, waist, sides,
   and frame edges for a stray hand; a plausible close-up of one hand is not a pass
   for the whole body. Record which hands are visible, occluded, or cropped.
+- Prop consistency: compare every anchored prop with its PROP ANCHOR line and
+  prop reference image: same colour, material, shape, size and distinctive marks.
+  A prop that changes colour or shape between scenes is a mismatch; regenerate
+  within the existing limits.
 - Object interaction: check the object's size and orientation, plausible finger
   placement and grip, contact and occlusion, and support appropriate to its apparent
   weight. Reject a large device floating above a hand, fingers passing through it,

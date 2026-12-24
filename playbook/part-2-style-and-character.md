@@ -29,7 +29,9 @@ For both paths:
    follow the authorization and action-time confirmation rules above.
 2. For a saved character select Use Character, choose the named reference and confirm it fills the primary slot. For an uploaded photo use Reference Photo 1 and select the intended image from the library. Do not identify it by recency alone.
 3. Verify the thumbnail is in slot 1. Leave Reference Photo 2 empty for this
-   single-character video. Preserve the reference throughout production.
+   single-character video, except for the prop reference image from the PROP
+   ANCHOR rule (Step 1 D) in scenes that show that prop. Never put a second
+   person in Reference Photo 2. Preserve the reference throughout production.
 
 ### Step 4 — Generate and inspect each scene
 

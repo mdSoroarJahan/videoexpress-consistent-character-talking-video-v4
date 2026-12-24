@@ -184,8 +184,35 @@ B) THE SCRIPT — 7 beats that tell one story about the topic, engineered as an
    feels short of ~60 seconds, ADD MORE SCENES (8-10 short scenes beats 6 long
    ones) — never stretch a line past 100 characters.
 
-C) THE VOICE — pick one and reuse the identical wording every scene, e.g.
-   "neutral American English accent, warm confident tone, natural conversational pace".
+C) THE VOICE ANCHOR — one fixed sentence that pins down this character's voice,
+   written once in Step 1 and pasted VERBATIM at the start of the Lipsync Video
+   Prompt in EVERY scene. Build it from the character (age, gender, personality,
+   origin, the story's tone) so the voice matches the person on screen. Fill all
+   seven slots in this order:
+     gender + age of voice; pitch (low / medium / high); timbre (warm, raspy,
+     bright, breathy...); default pace; accent; personality/attitude; one
+     signature habit (a small laugh, a pause before key words...).
+   Format:
+     "Only <Name> (female, mid-30s voice; medium-low pitch; warm and slightly husky;
+      steady, unhurried pace; neutral American accent; calm, reassuring confidence;
+      a soft breath before key words) speaks in English."
+   Freeze it like the bible. Never reword it between scenes. Each scene's emotion
+   is added AFTER the anchor ("...speaks in English. In this scene she sounds
+   shocked, voice rising") — the emotion changes, the anchor never does.
+
+D) THE PROP ANCHOR — for every object the character holds, shows or uses in more
+   than one scene (phone, torch, mug, notebook, product...), write one fixed line:
+     "PROP ANCHOR — <NAME>: <type>, <size relative to the hand or torso>, <exact
+      colour and material>, <shape>, <one or two distinctive marks such as a crack,
+      sticker, logo-free label or scratch>."
+   Paste it VERBATIM in the Image Prompt (after the bible, before the pose clause)
+   and in the Lipsync Video Prompt of every scene where that prop is visible. Add a
+   short per-scene state when it changes (screen on/off, lid open/closed). Never
+   describe the same prop with different words.
+   For the most important prop, generate one clean prop reference image (the prop
+   alone on a plain neutral surface, full object visible, no hands), inspect it,
+   save it, and put it in Reference Photo 2 for the scenes that show the prop.
+   Leave Reference Photo 2 empty in scenes without a prop.
 
 Show the script as a progress update without adding a routine approval checkpoint.
 The creative duration and word-count estimates are planning guidance; actual
